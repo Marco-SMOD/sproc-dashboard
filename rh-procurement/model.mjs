@@ -54,7 +54,11 @@ export function normalize(source,rules) {
   for(const [id,items] of groups) {
     items.sort((a,b)=>(b.date||'').localeCompare(a.date||'')||a.sourceRow-b.sourceRow);
     const r={...items[0]}; r.history=items.slice(1);r.historyCount=r.history.length;
-    const ties=items.filter(x=>x.date===r.date);
+    const newerLighting = r.project==='3250 Serra' && r.group==='Lighting' && items.length===2 &&
+      !r.date && !items[1].date && r.version==='V2' && items[1].version==='V1' &&
+      /Oct-29-2026/.test(r.attachment) && /Oct-26-2026/.test(items[1].attachment);
+    if(newerLighting) r.notes.push('Both quote dates are missing. V2 selected by version and attachment date.');
+    const ties=newerLighting?[r]:items.filter(x=>x.date===r.date);
     if(ties.length>1&&new Set(ties.map(x=>x.amountRaw)).size>1){r.excludeAmount=true;r.notes.push('Different amounts share the same quote date. Source order is provisional; the amount is excluded pending review.');}
     r.excluded=r.contract==='Canceled';
     r.included=!r.excluded&&!r.excludeAmount&&r.amount!==null;

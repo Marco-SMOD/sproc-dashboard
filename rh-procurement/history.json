@@ -1066,5 +1066,244 @@
       "urgent": 6
     },
     "changes": []
+  },
+  {
+    "fetchedAt": "2026-12-17T02:04:35.555Z",
+    "summary": {
+      "projects": 21,
+      "items": 37,
+      "amount": 2231147,
+      "unpriced": 8,
+      "paid": 256339.2,
+      "paidKnown": 12,
+      "paidUnknown": 25,
+      "remaining": 302972,
+      "remainingKnown": 10,
+      "target": 238634.8,
+      "targetKnown": 9,
+      "currentDue": 0.5,
+      "dueKnown": 9,
+      "urgent": 5
+    },
+    "changes": [
+      {
+        "project": "927 Bienveneda",
+        "item": "Alu Window/Door",
+        "kind": "Updated",
+        "fields": [
+          {
+            "key": "shipping",
+            "before": "2026-10-18",
+            "after": "2026-11-01"
+          },
+          {
+            "key": "arrival",
+            "before": "2026-11-07",
+            "after": "2026-11-16"
+          }
+        ]
+      },
+      {
+        "project": "933 Bienveneda",
+        "item": "Millwork",
+        "kind": "Updated",
+        "fields": [
+          {
+            "key": "contract",
+            "before": "",
+            "after": "Preparing"
+          }
+        ]
+      },
+      {
+        "project": "933 Bienveneda",
+        "item": "Window/Door package",
+        "kind": "Updated",
+        "fields": [
+          {
+            "key": "amount",
+            "before": 153857,
+            "after": null
+          },
+          {
+            "key": "drawing",
+            "before": "Updating",
+            "after": ""
+          },
+          {
+            "key": "logistics",
+            "before": 15000,
+            "after": 13000
+          }
+        ]
+      },
+      {
+        "project": "933 Bienveneda",
+        "item": "ADU-Alu Window/Door",
+        "kind": "Added",
+        "fields": []
+      },
+      {
+        "project": "949 Bienveneda",
+        "item": "Alu Window",
+        "kind": "Updated",
+        "fields": [
+          {
+            "key": "contract",
+            "before": "Preparing",
+            "after": "Signed"
+          },
+          {
+            "key": "drawing",
+            "before": "Drafting",
+            "after": "Under Reviewing"
+          }
+        ]
+      },
+      {
+        "project": "1202 Rimmer",
+        "item": "Steel Window",
+        "kind": "Updated",
+        "fields": [
+          {
+            "key": "amount",
+            "before": 291199,
+            "after": 277962
+          },
+          {
+            "key": "logistics",
+            "before": 18000,
+            "after": 15000
+          }
+        ]
+      },
+      {
+        "project": "1422 1/2 Evans",
+        "item": "Steel Window · VO",
+        "kind": "Updated",
+        "fields": [
+          {
+            "key": "shipping",
+            "before": "2026-10-18",
+            "after": "2026-11-01"
+          },
+          {
+            "key": "arrival",
+            "before": "2026-11-07",
+            "after": "2026-11-16"
+          }
+        ]
+      },
+      {
+        "project": "1422 1/2 Evans",
+        "item": "Steel Window",
+        "kind": "Updated",
+        "fields": [
+          {
+            "key": "shipping",
+            "before": null,
+            "after": "2026-11-01"
+          },
+          {
+            "key": "arrival",
+            "before": null,
+            "after": "2026-11-16"
+          }
+        ]
+      },
+      {
+        "project": "3250 Serra",
+        "item": "Stone",
+        "kind": "Updated",
+        "fields": [
+          {
+            "key": "contract",
+            "before": "",
+            "after": "Preparing"
+          }
+        ]
+      },
+      {
+        "project": "3250 Serra",
+        "item": "Lighting",
+        "kind": "Updated",
+        "fields": [
+          {
+            "key": "amount",
+            "before": 18905,
+            "after": 17783
+          }
+        ]
+      },
+      {
+        "project": "629 Erskine",
+        "item": "MDF Acoustic Panel",
+        "kind": "Added",
+        "fields": []
+      },
+      {
+        "project": "629 Erskine",
+        "item": "Corten Steel",
+        "kind": "Added",
+        "fields": []
+      },
+      {
+        "project": "629 Erskine",
+        "item": "Alu Window(slim)",
+        "kind": "Updated",
+        "fields": [
+          {
+            "key": "contract",
+            "before": "",
+            "after": "Preparing"
+          }
+        ]
+      },
+      {
+        "project": "867 ILIFF",
+        "item": "Steel/Alu Window",
+        "kind": "Updated",
+        "fields": [
+          {
+            "key": "contract",
+            "before": "",
+            "after": "Preparing"
+          },
+          {
+            "key": "drawing",
+            "before": "Updating",
+            "after": "Under Reviewing"
+          },
+          {
+            "key": "nextAction",
+            "before": "Shop drawing Under Revising",
+            "after": "Shop drawing Under Reviewing"
+          }
+        ]
+      },
+      {
+        "project": "867 ILIFF",
+        "item": "Millwork",
+        "kind": "Updated",
+        "fields": [
+          {
+            "key": "amount",
+            "before": null,
+            "after": 84255
+          },
+          {
+            "key": "logistics",
+            "before": null,
+            "after": 15000
+          }
+        ]
+      },
+      {
+        "project": "933 Bienveneda",
+        "item": "Millworks",
+        "kind": "Removed from source",
+        "fields": []
+      }
+    ]
   }
 ]

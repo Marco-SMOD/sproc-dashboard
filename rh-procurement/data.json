@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-10-29T02:00:29.386Z",
+  "fetchedAt": "2026-12-17T02:04:35.555Z",
   "sourceUrl": "https://docs.google.com/spreadsheets/d/15y-Yj0r4saG3KJefyCQuuOI7K0d3mGynF7iljSQo7vY/edit?gid=1353027088#gid=1353027088",
-  "sourceRows": 51,
+  "sourceRows": 57,
   "currency": "USD",
   "currencyNote": "Amounts follow the source $ / USD notation and are treated as USD; no currency conversion is applied.",
   "latest": [
@@ -68,8 +68,8 @@
       "drawing": "Approved",
       "production": "Completed",
       "leadDays": "60",
-      "shipping": "2026-10-18",
-      "arrival": "2026-11-07",
+      "shipping": "2026-11-01",
+      "arrival": "2026-11-16",
       "actualArrival": null,
       "notes": [
         "Aluminum window and window/door quotes are grouped as one purchase item; the latest quote date is used."
@@ -105,7 +105,7 @@
       "attachment": "V2_933 Bienveneda Millwork Quote-SPROC_Oct-26-2026.pdf",
       "priority": "Normal",
       "nextAction": "Confirm proposal",
-      "contract": "",
+      "contract": "Preparing",
       "paymentStage": "",
       "drawing": "",
       "production": "",
@@ -134,31 +134,31 @@
     {
       "sourceRow": 5,
       "project": "933 Bienveneda",
-      "supplier": "Alu/ Steel Window/Door",
-      "item": "Alu/ Steel Window/Door",
-      "version": "V10",
-      "amount": 153857,
-      "amountRaw": "$153,857",
+      "supplier": "Derchi/Ferro",
+      "item": "Alu Window/Door\n Alu/ Steel Window/Door",
+      "version": "V12",
+      "amount": null,
+      "amountRaw": "$87,095\n $131,495",
       "paid": null,
       "reportedUnpaid": null,
-      "logistics": 15000,
-      "date": "2026-10-13",
-      "dateRaw": "13 Oct, 2026",
-      "attachment": "V10-933 Bienveneda Alu& Steel Window Quote-SPROC_Oct 13 2026.pdf",
-      "priority": "Urgent",
+      "logistics": 13000,
+      "date": "2026-11-05",
+      "dateRaw": "5 Nov, 2026",
+      "attachment": "V12-933 Bienveneda Window Quote-SPROC_Nov-05-2026.pdf",
+      "priority": "High",
       "nextAction": "Confirm proposal",
       "contract": "",
       "paymentStage": "",
-      "drawing": "Updating",
+      "drawing": "",
       "production": "",
-      "leadDays": "90",
+      "leadDays": "60/90",
       "shipping": null,
       "arrival": null,
       "actualArrival": null,
       "notes": [
         "The latest Derchi package may overlap the Ferro steel-window option. They are provisionally grouped; confirm whether steel windows are an additional purchase.",
-        "Cumulative actual payment is missing; blank is not treated as zero.",
-        "Different amounts share the same quote date. Source order is provisional; the amount is excluded pending review."
+        "Multiple or missing quote amounts; excluded from the quote subtotal.",
+        "Cumulative actual payment is missing; blank is not treated as zero."
       ],
       "paidSource": null,
       "targetPct": null,
@@ -167,9 +167,78 @@
       "id": "933 Bienveneda|Window/Door package",
       "history": [
         {
-          "sourceRow": 6,
+          "sourceRow": 7,
           "project": "933 Bienveneda",
-          "supplier": "Alu Window/Door",
+          "supplier": "Derchi/Ferro",
+          "item": "Alu Window/Door\n Alu/ Steel Window/Door",
+          "version": "V11",
+          "amount": null,
+          "amountRaw": "$69,101\n $105,105",
+          "paid": null,
+          "reportedUnpaid": null,
+          "logistics": 14000,
+          "date": "2026-11-04",
+          "dateRaw": "4 Nov, 2026",
+          "attachment": "V11-933 Bienveneda Window Quote-SPROC_Nov 04 2026.pdf",
+          "priority": "High",
+          "nextAction": "Confirm proposal",
+          "contract": "",
+          "paymentStage": "",
+          "drawing": "",
+          "production": "",
+          "leadDays": "60/90",
+          "shipping": null,
+          "arrival": null,
+          "actualArrival": null,
+          "notes": [
+            "The latest Derchi package may overlap the Ferro steel-window option. They are provisionally grouped; confirm whether steel windows are an additional purchase.",
+            "Multiple or missing quote amounts; excluded from the quote subtotal.",
+            "Cumulative actual payment is missing; blank is not treated as zero."
+          ],
+          "paidSource": null,
+          "targetPct": null,
+          "group": "Window/Door package",
+          "isVO": false,
+          "id": "933 Bienveneda|Window/Door package"
+        },
+        {
+          "sourceRow": 8,
+          "project": "933 Bienveneda",
+          "supplier": "Derchi/Ferro",
+          "item": "Alu/ Steel Window/Door",
+          "version": "V10",
+          "amount": 153857,
+          "amountRaw": "$153,857",
+          "paid": null,
+          "reportedUnpaid": null,
+          "logistics": 15000,
+          "date": "2026-10-13",
+          "dateRaw": "13 Oct, 2026",
+          "attachment": "V10-933 Bienveneda Alu& Steel Window Quote-SPROC_Oct 13 2026.pdf",
+          "priority": "Urgent",
+          "nextAction": "Confirm proposal",
+          "contract": "",
+          "paymentStage": "",
+          "drawing": "Updating",
+          "production": "",
+          "leadDays": "90",
+          "shipping": null,
+          "arrival": null,
+          "actualArrival": null,
+          "notes": [
+            "The latest Derchi package may overlap the Ferro steel-window option. They are provisionally grouped; confirm whether steel windows are an additional purchase.",
+            "Cumulative actual payment is missing; blank is not treated as zero."
+          ],
+          "paidSource": null,
+          "targetPct": null,
+          "group": "Window/Door package",
+          "isVO": false,
+          "id": "933 Bienveneda|Window/Door package"
+        },
+        {
+          "sourceRow": 9,
+          "project": "933 Bienveneda",
+          "supplier": "Derchi",
           "item": "Alu Window/Door",
           "version": "V9",
           "amount": 69101,
@@ -201,7 +270,7 @@
           "id": "933 Bienveneda|Window/Door package"
         },
         {
-          "sourceRow": 7,
+          "sourceRow": 10,
           "project": "933 Bienveneda",
           "supplier": "Derchi/Ferro",
           "item": "Alu/ Steel Window/Door",
@@ -234,52 +303,7 @@
           "id": "933 Bienveneda|Window/Door package"
         }
       ],
-      "historyCount": 2,
-      "excludeAmount": true,
-      "excluded": false,
-      "included": false,
-      "remaining": null,
-      "target": null,
-      "currentDue": null,
-      "stage": "Shop drawings",
-      "urgent": true
-    },
-    {
-      "sourceRow": 8,
-      "project": "933 Bienveneda",
-      "supplier": "Yugang",
-      "item": "Millworks",
-      "version": "",
-      "amount": null,
-      "amountRaw": "",
-      "paid": null,
-      "reportedUnpaid": null,
-      "logistics": null,
-      "date": null,
-      "dateRaw": "",
-      "attachment": "",
-      "priority": "",
-      "nextAction": "",
-      "contract": "",
-      "paymentStage": "",
-      "drawing": "",
-      "production": "",
-      "leadDays": "",
-      "shipping": null,
-      "arrival": null,
-      "actualArrival": null,
-      "notes": [
-        "Multiple or missing quote amounts; excluded from the quote subtotal.",
-        "Cumulative actual payment is missing; blank is not treated as zero.",
-        "Quote date is unrecognized; latest-version selection needs review."
-      ],
-      "paidSource": null,
-      "targetPct": null,
-      "group": "Millworks",
-      "isVO": false,
-      "id": "933 Bienveneda|Millworks",
-      "history": [],
-      "historyCount": 0,
+      "historyCount": 4,
       "excluded": false,
       "included": false,
       "remaining": null,
@@ -289,7 +313,49 @@
       "urgent": false
     },
     {
-      "sourceRow": 9,
+      "sourceRow": 6,
+      "project": "933 Bienveneda",
+      "supplier": "Derchi",
+      "item": "ADU-Alu Window/Door",
+      "version": "V1",
+      "amount": 11351,
+      "amountRaw": "$11,351",
+      "paid": null,
+      "reportedUnpaid": null,
+      "logistics": 0,
+      "date": "2026-11-02",
+      "dateRaw": "2 Nov, 2026",
+      "attachment": "V1-933 Bienveneda ADU_Alu Window Quote-SPROC_Nov 02 2026.pdf",
+      "priority": "Normal",
+      "nextAction": "Confirm proposal",
+      "contract": "",
+      "paymentStage": "",
+      "drawing": "",
+      "production": "",
+      "leadDays": "60",
+      "shipping": null,
+      "arrival": null,
+      "actualArrival": null,
+      "notes": [
+        "Cumulative actual payment is missing; blank is not treated as zero."
+      ],
+      "paidSource": null,
+      "targetPct": null,
+      "group": "ADU-Alu Window/Door",
+      "isVO": false,
+      "id": "933 Bienveneda|ADU-Alu Window/Door",
+      "history": [],
+      "historyCount": 0,
+      "excluded": false,
+      "included": true,
+      "remaining": null,
+      "target": null,
+      "currentDue": null,
+      "stage": "Quote / Contracting",
+      "urgent": false
+    },
+    {
+      "sourceRow": 11,
       "project": "949 Bienveneda",
       "supplier": "Derchi",
       "item": "Alu Window",
@@ -304,9 +370,9 @@
       "attachment": "V5-949-Window Quote-SPROC-20260727.pdf",
       "priority": "Urgent",
       "nextAction": "Shop drawing",
-      "contract": "Preparing",
+      "contract": "Signed",
       "paymentStage": "Pay-to 10%",
-      "drawing": "Drafting",
+      "drawing": "Under Reviewing",
       "production": "",
       "leadDays": "60",
       "shipping": null,
@@ -329,7 +395,7 @@
       "urgent": true
     },
     {
-      "sourceRow": 10,
+      "sourceRow": 12,
       "project": "16616 Bienveneda",
       "supplier": "Derchi",
       "item": "Garage Door",
@@ -362,7 +428,7 @@
       "id": "16616 Bienveneda|Garage Door",
       "history": [
         {
-          "sourceRow": 11,
+          "sourceRow": 13,
           "project": "16616 Bienveneda",
           "supplier": "Derchi",
           "item": "Garage Door",
@@ -405,7 +471,7 @@
       "urgent": false
     },
     {
-      "sourceRow": 12,
+      "sourceRow": 14,
       "project": "16616 Bienveneda",
       "supplier": "Yugang",
       "item": "Cabinet",
@@ -445,7 +511,7 @@
       "urgent": false
     },
     {
-      "sourceRow": 13,
+      "sourceRow": 15,
       "project": "16620 Bienveneda",
       "supplier": "Derchi",
       "item": "Alu Window",
@@ -478,7 +544,7 @@
       "id": "16620 Bienveneda|Alu Window",
       "history": [
         {
-          "sourceRow": 14,
+          "sourceRow": 16,
           "project": "16620 Bienveneda",
           "supplier": "Derchi",
           "item": "Alu Window",
@@ -521,7 +587,7 @@
       "urgent": true
     },
     {
-      "sourceRow": 15,
+      "sourceRow": 17,
       "project": "16620 Bienveneda",
       "supplier": "Modomade",
       "item": "Design Service",
@@ -554,7 +620,7 @@
       "id": "16620 Bienveneda|Design Service",
       "history": [
         {
-          "sourceRow": 16,
+          "sourceRow": 18,
           "project": "16620 Bienveneda",
           "supplier": "Modomade",
           "item": "Design Service",
@@ -597,7 +663,7 @@
       "urgent": false
     },
     {
-      "sourceRow": 17,
+      "sourceRow": 19,
       "project": "1202 Rimmer",
       "supplier": "Kebo",
       "item": "Lighting",
@@ -639,19 +705,19 @@
       "urgent": false
     },
     {
-      "sourceRow": 18,
+      "sourceRow": 20,
       "project": "1202 Rimmer",
       "supplier": "FERRO",
       "item": "Steel Window",
-      "version": "V2",
-      "amount": 291199,
-      "amountRaw": "$291,199",
+      "version": "V3",
+      "amount": 277962,
+      "amountRaw": "$277,962",
       "paid": null,
-      "reportedUnpaid": 291199,
-      "logistics": 18000,
-      "date": "2026-10-20",
-      "dateRaw": "20 Oct, 2026",
-      "attachment": "V2-1202 Rimmer Window Quote-SPROC_Oct-20-2026.pdf",
+      "reportedUnpaid": 277962,
+      "logistics": 15000,
+      "date": "2026-11-03",
+      "dateRaw": "3 Nov, 2026",
+      "attachment": "V3-1202 Rimmer Window Quote-SPROC_Nov-03-2026.pdf",
       "priority": "High",
       "nextAction": "prepayment+shop drawing",
       "contract": "Preparing",
@@ -672,7 +738,40 @@
       "id": "1202 Rimmer|Steel Window",
       "history": [
         {
-          "sourceRow": 19,
+          "sourceRow": 21,
+          "project": "1202 Rimmer",
+          "supplier": "FERRO",
+          "item": "Steel Window",
+          "version": "V2",
+          "amount": 291199,
+          "amountRaw": "$291,199",
+          "paid": null,
+          "reportedUnpaid": 291199,
+          "logistics": 18000,
+          "date": "2026-10-20",
+          "dateRaw": "20 Oct, 2026",
+          "attachment": "V2-1202 Rimmer Window Quote-SPROC_Oct-20-2026.pdf",
+          "priority": "High",
+          "nextAction": "prepayment+shop drawing",
+          "contract": "Preparing",
+          "paymentStage": "",
+          "drawing": "",
+          "production": "",
+          "leadDays": "90",
+          "shipping": null,
+          "arrival": null,
+          "actualArrival": null,
+          "notes": [
+            "Cumulative actual payment is missing; blank is not treated as zero."
+          ],
+          "paidSource": null,
+          "targetPct": null,
+          "group": "Steel Window",
+          "isVO": false,
+          "id": "1202 Rimmer|Steel Window"
+        },
+        {
+          "sourceRow": 22,
           "project": "1202 Rimmer",
           "supplier": "Pan Steel",
           "item": "Steel Window",
@@ -705,7 +804,7 @@
           "id": "1202 Rimmer|Steel Window"
         }
       ],
-      "historyCount": 1,
+      "historyCount": 2,
       "excluded": false,
       "included": true,
       "remaining": null,
@@ -715,8 +814,8 @@
       "urgent": false
     },
     {
-      "sourceRow": 20,
-      "project": "14221 Evans",
+      "sourceRow": 23,
+      "project": "1422 1/2 Evans",
       "supplier": "Ferro",
       "item": "Steel Window",
       "version": "V1",
@@ -735,8 +834,8 @@
       "drawing": "Approved",
       "production": "Completed",
       "leadDays": "90",
-      "shipping": "2026-10-18",
-      "arrival": "2026-11-07",
+      "shipping": "2026-11-01",
+      "arrival": "2026-11-16",
       "actualArrival": null,
       "notes": [
         "The attachment is marked VO ($5,692). Confirm whether it is additive to the base order; excluded from the quote subtotal until clarified."
@@ -746,7 +845,7 @@
       "group": "Steel Window · VO",
       "isVO": true,
       "excludeAmount": true,
-      "id": "14221 Evans|Steel Window · VO",
+      "id": "1422 1/2 Evans|Steel Window · VO",
       "history": [],
       "historyCount": 0,
       "excluded": false,
@@ -758,8 +857,8 @@
       "urgent": false
     },
     {
-      "sourceRow": 21,
-      "project": "14221 Evans",
+      "sourceRow": 24,
+      "project": "1422 1/2 Evans",
       "supplier": "Ferro",
       "item": "Steel Window",
       "version": "V1",
@@ -778,19 +877,19 @@
       "drawing": "Approved",
       "production": "Completed",
       "leadDays": "90",
-      "shipping": null,
-      "arrival": null,
+      "shipping": "2026-11-01",
+      "arrival": "2026-11-16",
       "actualArrival": null,
       "notes": [],
       "paidSource": "Paid column",
       "targetPct": 100,
       "group": "Steel Window",
       "isVO": false,
-      "id": "14221 Evans|Steel Window",
+      "id": "1422 1/2 Evans|Steel Window",
       "history": [
         {
-          "sourceRow": 22,
-          "project": "14221 Evans",
+          "sourceRow": 25,
+          "project": "1422 1/2 Evans",
           "supplier": "Ferro",
           "item": "Steel Window",
           "version": "V1",
@@ -819,7 +918,7 @@
           "targetPct": null,
           "group": "Steel Window",
           "isVO": false,
-          "id": "14221 Evans|Steel Window"
+          "id": "1422 1/2 Evans|Steel Window"
         }
       ],
       "historyCount": 1,
@@ -832,7 +931,7 @@
       "urgent": false
     },
     {
-      "sourceRow": 23,
+      "sourceRow": 26,
       "project": "14833 Sunset",
       "supplier": "Derchi",
       "item": "Alu Window",
@@ -863,7 +962,7 @@
       "id": "14833 Sunset|Alu Window",
       "history": [
         {
-          "sourceRow": 24,
+          "sourceRow": 27,
           "project": "14833 Sunset",
           "supplier": "Derchi",
           "item": "Alu Window",
@@ -896,7 +995,7 @@
           "id": "14833 Sunset|Alu Window"
         },
         {
-          "sourceRow": 25,
+          "sourceRow": 28,
           "project": "14833 Sunset",
           "supplier": "Derchi",
           "item": "Alu Window",
@@ -939,7 +1038,7 @@
       "urgent": true
     },
     {
-      "sourceRow": 26,
+      "sourceRow": 29,
       "project": "641 Alma",
       "supplier": "Ferro/\nLuvindow/\nForest Bright/\nDerchi",
       "item": "Steel Doors,\nAlu-clad Wood window,\nInterior Doors,\nGarage Doors",
@@ -981,8 +1080,8 @@
       "urgent": false
     },
     {
-      "sourceRow": 27,
-      "project": "3250 Seirra",
+      "sourceRow": 30,
+      "project": "3250 Serra",
       "supplier": "YUXING",
       "item": "Stone",
       "version": "V1",
@@ -996,7 +1095,7 @@
       "attachment": "V1_3250_Sierra_Stone_Quote_SPROC_Oct-27-2026.pdf",
       "priority": "Normal",
       "nextAction": "Confirm proposal",
-      "contract": "",
+      "contract": "Preparing",
       "paymentStage": "",
       "drawing": "",
       "production": "",
@@ -1013,7 +1112,7 @@
       "targetPct": null,
       "group": "Stone",
       "isVO": false,
-      "id": "3250 Seirra|Stone",
+      "id": "3250 Serra|Stone",
       "history": [],
       "historyCount": 0,
       "excluded": false,
@@ -1025,19 +1124,19 @@
       "urgent": false
     },
     {
-      "sourceRow": 28,
-      "project": "3250 Seirra",
+      "sourceRow": 31,
+      "project": "3250 Serra",
       "supplier": "Kebo",
       "item": "Lighting",
-      "version": "V1",
-      "amount": 18905,
-      "amountRaw": "$18,905",
+      "version": "V2",
+      "amount": 17783,
+      "amountRaw": "$17,783",
       "paid": null,
       "reportedUnpaid": null,
       "logistics": null,
       "date": null,
       "dateRaw": "",
-      "attachment": "V1_3250 SIERRA_Lighting Quote-SPROC_Oct-26-2026.pdf",
+      "attachment": "V2_3250 SIERRA_Lighting Quote-SPROC_Oct-29-2026.pdf",
       "priority": "Normal",
       "nextAction": "Confirm proposal",
       "contract": "",
@@ -1050,15 +1149,51 @@
       "actualArrival": null,
       "notes": [
         "Cumulative actual payment is missing; blank is not treated as zero.",
-        "Quote date is unrecognized; latest-version selection needs review."
+        "Quote date is unrecognized; latest-version selection needs review.",
+        "Both quote dates are missing. V2 selected by version and attachment date."
       ],
       "paidSource": null,
       "targetPct": null,
       "group": "Lighting",
       "isVO": false,
-      "id": "3250 Seirra|Lighting",
-      "history": [],
-      "historyCount": 0,
+      "id": "3250 Serra|Lighting",
+      "history": [
+        {
+          "sourceRow": 32,
+          "project": "3250 Serra",
+          "supplier": "Kebo",
+          "item": "Lighting",
+          "version": "V1",
+          "amount": 18905,
+          "amountRaw": "$18,905",
+          "paid": null,
+          "reportedUnpaid": null,
+          "logistics": null,
+          "date": null,
+          "dateRaw": "",
+          "attachment": "V1_3250 SIERRA_Lighting Quote-SPROC_Oct-26-2026.pdf",
+          "priority": "Normal",
+          "nextAction": "Confirm proposal",
+          "contract": "",
+          "paymentStage": "",
+          "drawing": "",
+          "production": "",
+          "leadDays": "30",
+          "shipping": null,
+          "arrival": null,
+          "actualArrival": null,
+          "notes": [
+            "Cumulative actual payment is missing; blank is not treated as zero.",
+            "Quote date is unrecognized; latest-version selection needs review."
+          ],
+          "paidSource": null,
+          "targetPct": null,
+          "group": "Lighting",
+          "isVO": false,
+          "id": "3250 Serra|Lighting"
+        }
+      ],
+      "historyCount": 1,
       "excluded": false,
       "included": true,
       "remaining": null,
@@ -1068,8 +1203,8 @@
       "urgent": false
     },
     {
-      "sourceRow": 29,
-      "project": "3250 Seirra",
+      "sourceRow": 33,
+      "project": "3250 Serra",
       "supplier": "Yugang",
       "item": "Cabinet",
       "version": "V4",
@@ -1096,7 +1231,7 @@
       "targetPct": 10,
       "group": "Cabinet",
       "isVO": false,
-      "id": "3250 Seirra|Cabinet",
+      "id": "3250 Serra|Cabinet",
       "history": [],
       "historyCount": 0,
       "excluded": false,
@@ -1108,7 +1243,92 @@
       "urgent": true
     },
     {
-      "sourceRow": 30,
+      "sourceRow": 34,
+      "project": "629 Erskine",
+      "supplier": "Mingyang",
+      "item": "MDF Acoustic Panel",
+      "version": "V1",
+      "amount": null,
+      "amountRaw": "$14,914\n $12,437",
+      "paid": null,
+      "reportedUnpaid": null,
+      "logistics": null,
+      "date": "2026-09-04",
+      "dateRaw": "4 Sep, 2026",
+      "attachment": "V2-629 Erskine MDF Acoustic Panel Quote-SPROC_Sep 04 2026.pdf",
+      "priority": "Normal",
+      "nextAction": "Confirm proposal",
+      "contract": "",
+      "paymentStage": "",
+      "drawing": "",
+      "production": "",
+      "leadDays": "30",
+      "shipping": null,
+      "arrival": null,
+      "actualArrival": null,
+      "notes": [
+        "Multiple or missing quote amounts; excluded from the quote subtotal.",
+        "Cumulative actual payment is missing; blank is not treated as zero."
+      ],
+      "paidSource": null,
+      "targetPct": null,
+      "group": "MDF Acoustic Panel",
+      "isVO": false,
+      "id": "629 Erskine|MDF Acoustic Panel",
+      "history": [],
+      "historyCount": 0,
+      "excluded": false,
+      "included": false,
+      "remaining": null,
+      "target": null,
+      "currentDue": null,
+      "stage": "Quote / Contracting",
+      "urgent": false
+    },
+    {
+      "sourceRow": 35,
+      "project": "629 Erskine",
+      "supplier": "TBK",
+      "item": "Corten Steel",
+      "version": "V1",
+      "amount": 78405,
+      "amountRaw": "$78,405",
+      "paid": null,
+      "reportedUnpaid": null,
+      "logistics": 18000,
+      "date": "2026-09-04",
+      "dateRaw": "4 Sep, 2026",
+      "attachment": "V1-629 Erskine Corten Steel Quote-SPROC_Sep 04 2026.pdf",
+      "priority": "Normal",
+      "nextAction": "Confirm proposal",
+      "contract": "",
+      "paymentStage": "",
+      "drawing": "",
+      "production": "",
+      "leadDays": "45",
+      "shipping": null,
+      "arrival": null,
+      "actualArrival": null,
+      "notes": [
+        "Cumulative actual payment is missing; blank is not treated as zero."
+      ],
+      "paidSource": null,
+      "targetPct": null,
+      "group": "Corten Steel",
+      "isVO": false,
+      "id": "629 Erskine|Corten Steel",
+      "history": [],
+      "historyCount": 0,
+      "excluded": false,
+      "included": true,
+      "remaining": null,
+      "target": null,
+      "currentDue": null,
+      "stage": "Quote / Contracting",
+      "urgent": false
+    },
+    {
+      "sourceRow": 36,
       "project": "629 Erskine",
       "supplier": "North Window\nOUDISHI",
       "item": "Alu Window(slim)",
@@ -1123,7 +1343,7 @@
       "attachment": "V4_629 Erskine-Window Quote_North Window & OUDISHI_SPROC_Oct-27-2026.pdf",
       "priority": "High",
       "nextAction": "Confirm proposal",
-      "contract": "",
+      "contract": "Preparing",
       "paymentStage": "",
       "drawing": "",
       "production": "",
@@ -1142,7 +1362,7 @@
       "id": "629 Erskine|Alu Window(slim)",
       "history": [
         {
-          "sourceRow": 33,
+          "sourceRow": 39,
           "project": "629 Erskine",
           "supplier": "Derchi/\nNorth Window",
           "item": "Alu Window(slim)",
@@ -1185,9 +1405,9 @@
       "urgent": false
     },
     {
-      "sourceRow": 31,
+      "sourceRow": 37,
       "project": "629 Erskine",
-      "supplier": "Shangbu",
+      "supplier": "Shangbu\nJabil",
       "item": "Staircase",
       "version": "V6",
       "amount": null,
@@ -1219,7 +1439,7 @@
       "id": "629 Erskine|Staircase",
       "history": [
         {
-          "sourceRow": 32,
+          "sourceRow": 38,
           "project": "629 Erskine",
           "supplier": "Shangbu",
           "item": "Staircase",
@@ -1260,7 +1480,7 @@
       "urgent": false
     },
     {
-      "sourceRow": 34,
+      "sourceRow": 41,
       "project": "867 ILIFF",
       "supplier": "KEBO\n YUXING",
       "item": "Lighting\n Marble Sink",
@@ -1302,10 +1522,10 @@
       "urgent": false
     },
     {
-      "sourceRow": 35,
+      "sourceRow": 42,
       "project": "867 ILIFF",
       "supplier": "Fujian Stone",
-      "item": "Stone",
+      "item": "Exterior Stone",
       "version": "V1",
       "amount": 9523,
       "amountRaw": "$9,523",
@@ -1330,9 +1550,9 @@
       ],
       "paidSource": null,
       "targetPct": null,
-      "group": "Stone",
+      "group": "Exterior Stone",
       "isVO": false,
-      "id": "867 ILIFF|Stone",
+      "id": "867 ILIFF|Exterior Stone",
       "history": [],
       "historyCount": 0,
       "excluded": false,
@@ -1344,7 +1564,7 @@
       "urgent": false
     },
     {
-      "sourceRow": 36,
+      "sourceRow": 43,
       "project": "867 ILIFF",
       "supplier": "Ferro/\nDerchi",
       "item": "Steel/Alu Window",
@@ -1358,10 +1578,10 @@
       "dateRaw": "21 Sep, 2026",
       "attachment": "V2_867 ILIFF ARCH Steel windows & Alu windows price-10Sep2026(with U-Factor).pdf",
       "priority": "Normal",
-      "nextAction": "Shop drawing Under Revising",
-      "contract": "",
+      "nextAction": "Shop drawing Under Reviewing",
+      "contract": "Preparing",
       "paymentStage": "Pay-to 10%",
-      "drawing": "Updating",
+      "drawing": "Under Reviewing",
       "production": "",
       "leadDays": "90\n60",
       "shipping": null,
@@ -1384,16 +1604,16 @@
       "urgent": false
     },
     {
-      "sourceRow": 37,
+      "sourceRow": 44,
       "project": "867 ILIFF",
-      "supplier": "",
+      "supplier": "YUGANG",
       "item": "Millwork",
       "version": "V1",
-      "amount": null,
-      "amountRaw": "",
+      "amount": 84255,
+      "amountRaw": "$84,255",
       "paid": null,
       "reportedUnpaid": null,
-      "logistics": null,
+      "logistics": 15000,
       "date": null,
       "dateRaw": "",
       "attachment": "",
@@ -1408,7 +1628,6 @@
       "arrival": null,
       "actualArrival": null,
       "notes": [
-        "Multiple or missing quote amounts; excluded from the quote subtotal.",
         "Cumulative actual payment is missing; blank is not treated as zero.",
         "Quote date is unrecognized; latest-version selection needs review."
       ],
@@ -1420,7 +1639,7 @@
       "history": [],
       "historyCount": 0,
       "excluded": false,
-      "included": false,
+      "included": true,
       "remaining": null,
       "target": null,
       "currentDue": null,
@@ -1428,7 +1647,7 @@
       "urgent": false
     },
     {
-      "sourceRow": 38,
+      "sourceRow": 45,
       "project": "14821 Sunset",
       "supplier": "Luvindow(Shandong Doorwin)",
       "item": "Alu-clad Wood Window",
@@ -1461,7 +1680,7 @@
       "id": "14821 Sunset|Alu-clad Wood Window",
       "history": [
         {
-          "sourceRow": 39,
+          "sourceRow": 46,
           "project": "14821 Sunset",
           "supplier": "Luvindow(Shandong Doorwin)",
           "item": "Alu-clad Wood Window",
@@ -1504,7 +1723,7 @@
       "urgent": false
     },
     {
-      "sourceRow": 40,
+      "sourceRow": 47,
       "project": "625 N. Palmera",
       "supplier": "Ferro/Luvindow/Derchi",
       "item": "Steel Window & Alu-clad wood window",
@@ -1546,7 +1765,7 @@
       "urgent": false
     },
     {
-      "sourceRow": 41,
+      "sourceRow": 48,
       "project": "1014 Galloway",
       "supplier": "Derchi",
       "item": "Alu Window",
@@ -1588,7 +1807,7 @@
       "urgent": false
     },
     {
-      "sourceRow": 42,
+      "sourceRow": 49,
       "project": "940 Bienveneda",
       "supplier": "MantianStar",
       "item": "T7 Capsule House",
@@ -1621,7 +1840,7 @@
       "id": "940 Bienveneda|T7 Capsule House",
       "history": [
         {
-          "sourceRow": 43,
+          "sourceRow": 50,
           "project": "940 Bienveneda",
           "supplier": "MantianStar",
           "item": "T7 Capsule House",
@@ -1664,7 +1883,7 @@
       "urgent": false
     },
     {
-      "sourceRow": 44,
+      "sourceRow": 51,
       "project": "940 Bienveneda",
       "supplier": "MantianStar",
       "item": "T5 Office Trailer",
@@ -1695,7 +1914,7 @@
       "id": "940 Bienveneda|T5 Office Trailer",
       "history": [
         {
-          "sourceRow": 45,
+          "sourceRow": 52,
           "project": "940 Bienveneda",
           "supplier": "MantianStar",
           "item": "T5 Office Trailer",
@@ -1738,7 +1957,7 @@
       "urgent": true
     },
     {
-      "sourceRow": 46,
+      "sourceRow": 53,
       "project": "940 Bienveneda",
       "supplier": "MantianStar",
       "item": "Office Trailer",
@@ -1771,7 +1990,7 @@
       "id": "940 Bienveneda|Office Trailer",
       "history": [
         {
-          "sourceRow": 47,
+          "sourceRow": 54,
           "project": "940 Bienveneda",
           "supplier": "MantianStar",
           "item": "Office Trailer",
@@ -1815,7 +2034,7 @@
       "urgent": false
     },
     {
-      "sourceRow": 48,
+      "sourceRow": 55,
       "project": "15871 Asilomar",
       "supplier": "Derchi",
       "item": "Alu Window",
@@ -1857,7 +2076,7 @@
       "urgent": false
     },
     {
-      "sourceRow": 49,
+      "sourceRow": 56,
       "project": "18400 Coastline",
       "supplier": "Ferro/\nDerchi",
       "item": "Steel/Alu Window",
@@ -1901,7 +2120,7 @@
       "urgent": false
     },
     {
-      "sourceRow": 50,
+      "sourceRow": 57,
       "project": "946 Bienveneda",
       "supplier": "Derchi",
       "item": "Alu Window",
@@ -1943,7 +2162,7 @@
       "urgent": false
     },
     {
-      "sourceRow": 51,
+      "sourceRow": 58,
       "project": "15444 Albright",
       "supplier": "North",
       "item": "Alu Window",
@@ -1985,7 +2204,7 @@
       "urgent": false
     },
     {
-      "sourceRow": 52,
+      "sourceRow": 59,
       "project": "528 Erskine",
       "supplier": "Derchi",
       "item": "Alu Window",
@@ -2028,23 +2247,242 @@
       "urgent": false
     }
   ],
-  "historyRows": 15,
+  "historyRows": 19,
   "summary": {
     "projects": 21,
-    "items": 35,
-    "amount": 2071495,
-    "unpriced": 9,
+    "items": 37,
+    "amount": 2231147,
+    "unpriced": 8,
     "paid": 256339.2,
     "paidKnown": 12,
-    "paidUnknown": 23,
+    "paidUnknown": 25,
     "remaining": 302972,
     "remainingKnown": 10,
     "target": 238634.8,
     "targetKnown": 9,
     "currentDue": 0.5,
     "dueKnown": 9,
-    "urgent": 6
+    "urgent": 5
   },
-  "changes": [],
-  "previousAt": "2026-10-29T01:09:05.743Z"
+  "changes": [
+    {
+      "project": "927 Bienveneda",
+      "item": "Alu Window/Door",
+      "kind": "Updated",
+      "fields": [
+        {
+          "key": "shipping",
+          "before": "2026-10-18",
+          "after": "2026-11-01"
+        },
+        {
+          "key": "arrival",
+          "before": "2026-11-07",
+          "after": "2026-11-16"
+        }
+      ]
+    },
+    {
+      "project": "933 Bienveneda",
+      "item": "Millwork",
+      "kind": "Updated",
+      "fields": [
+        {
+          "key": "contract",
+          "before": "",
+          "after": "Preparing"
+        }
+      ]
+    },
+    {
+      "project": "933 Bienveneda",
+      "item": "Window/Door package",
+      "kind": "Updated",
+      "fields": [
+        {
+          "key": "amount",
+          "before": 153857,
+          "after": null
+        },
+        {
+          "key": "drawing",
+          "before": "Updating",
+          "after": ""
+        },
+        {
+          "key": "logistics",
+          "before": 15000,
+          "after": 13000
+        }
+      ]
+    },
+    {
+      "project": "933 Bienveneda",
+      "item": "ADU-Alu Window/Door",
+      "kind": "Added",
+      "fields": []
+    },
+    {
+      "project": "949 Bienveneda",
+      "item": "Alu Window",
+      "kind": "Updated",
+      "fields": [
+        {
+          "key": "contract",
+          "before": "Preparing",
+          "after": "Signed"
+        },
+        {
+          "key": "drawing",
+          "before": "Drafting",
+          "after": "Under Reviewing"
+        }
+      ]
+    },
+    {
+      "project": "1202 Rimmer",
+      "item": "Steel Window",
+      "kind": "Updated",
+      "fields": [
+        {
+          "key": "amount",
+          "before": 291199,
+          "after": 277962
+        },
+        {
+          "key": "logistics",
+          "before": 18000,
+          "after": 15000
+        }
+      ]
+    },
+    {
+      "project": "1422 1/2 Evans",
+      "item": "Steel Window · VO",
+      "kind": "Updated",
+      "fields": [
+        {
+          "key": "shipping",
+          "before": "2026-10-18",
+          "after": "2026-11-01"
+        },
+        {
+          "key": "arrival",
+          "before": "2026-11-07",
+          "after": "2026-11-16"
+        }
+      ]
+    },
+    {
+      "project": "1422 1/2 Evans",
+      "item": "Steel Window",
+      "kind": "Updated",
+      "fields": [
+        {
+          "key": "shipping",
+          "before": null,
+          "after": "2026-11-01"
+        },
+        {
+          "key": "arrival",
+          "before": null,
+          "after": "2026-11-16"
+        }
+      ]
+    },
+    {
+      "project": "3250 Serra",
+      "item": "Stone",
+      "kind": "Updated",
+      "fields": [
+        {
+          "key": "contract",
+          "before": "",
+          "after": "Preparing"
+        }
+      ]
+    },
+    {
+      "project": "3250 Serra",
+      "item": "Lighting",
+      "kind": "Updated",
+      "fields": [
+        {
+          "key": "amount",
+          "before": 18905,
+          "after": 17783
+        }
+      ]
+    },
+    {
+      "project": "629 Erskine",
+      "item": "MDF Acoustic Panel",
+      "kind": "Added",
+      "fields": []
+    },
+    {
+      "project": "629 Erskine",
+      "item": "Corten Steel",
+      "kind": "Added",
+      "fields": []
+    },
+    {
+      "project": "629 Erskine",
+      "item": "Alu Window(slim)",
+      "kind": "Updated",
+      "fields": [
+        {
+          "key": "contract",
+          "before": "",
+          "after": "Preparing"
+        }
+      ]
+    },
+    {
+      "project": "867 ILIFF",
+      "item": "Steel/Alu Window",
+      "kind": "Updated",
+      "fields": [
+        {
+          "key": "contract",
+          "before": "",
+          "after": "Preparing"
+        },
+        {
+          "key": "drawing",
+          "before": "Updating",
+          "after": "Under Reviewing"
+        },
+        {
+          "key": "nextAction",
+          "before": "Shop drawing Under Revising",
+          "after": "Shop drawing Under Reviewing"
+        }
+      ]
+    },
+    {
+      "project": "867 ILIFF",
+      "item": "Millwork",
+      "kind": "Updated",
+      "fields": [
+        {
+          "key": "amount",
+          "before": null,
+          "after": 84255
+        },
+        {
+          "key": "logistics",
+          "before": null,
+          "after": 15000
+        }
+      ]
+    },
+    {
+      "project": "933 Bienveneda",
+      "item": "Millworks",
+      "kind": "Removed from source",
+      "fields": []
+    }
+  ],
+  "previousAt": "2026-10-29T02:00:29.386Z"
 }
