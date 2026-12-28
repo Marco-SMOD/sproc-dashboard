@@ -1305,5 +1305,25 @@
         "fields": []
       }
     ]
+  },
+  {
+    "fetchedAt": "2026-12-28T15:02:24.881Z",
+    "summary": {
+      "projects": 21,
+      "items": 37,
+      "amount": 2231147,
+      "unpriced": 8,
+      "paid": 256339.2,
+      "paidKnown": 12,
+      "paidUnknown": 25,
+      "remaining": 302972,
+      "remainingKnown": 10,
+      "target": 238634.8,
+      "targetKnown": 9,
+      "currentDue": 0.5,
+      "dueKnown": 9,
+      "urgent": 5
+    },
+    "changes": []
   }
 ]
